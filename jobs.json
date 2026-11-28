@@ -1,57 +1,21 @@
 [
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3413685",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3235057",
     "title": "INGINER AUTOVEHICULE RUTIERE",
-    "company": "MOLDOCOR SA",
+    "company": "INFOPRO DIGITAL AUTOMOTIVE SOCIETATE CU RASPUNDERE LIMITATĂ",
     "location": [
-      "PIATRA-NEAMT",
+      "BUCURESTI SECTORUL 5",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-16T13:05:46Z",
-    "status": "verified",
-    "tags": [
-      "Proiectare autovehicule",
-      "Calcul autovehicule"
-    ],
-    "matchPercentage": 92,
-    "reason": "Poziția de inginer autovehicule rutiere pentru absolvenți fără experiență folosește direct competențele de proiectare și calcul auto."
-  },
-  {
-    "url": "https://www.irum.ro/posturi-vacante/inginer-proiectant-mecanic-angrenaje-si-transmisii-mecanice/",
-    "title": "INGINER PROIECTANT MECANIC - ANGRENAJE SI TRANSMISII MECANICE",
-    "company": "IRUM SA",
-    "location": [
-      "Reghin",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T11:18:37Z",
+    "date": "2026-11-16T13:11:14Z",
     "status": "tested",
     "tags": [
-      "Transmisii",
-      "Organe de masini"
-    ],
-    "matchPercentage": 92,
-    "reason": "Proiectarea angrenajelor și transmisiilor, cu calcule de rezistență, modele 3D și desene de execuție, se potrivește perfect competențelor de organe de mașini și transmisii."
-  },
-  {
-    "url": "https://www.teamland.ro/apply.php?id=714",
-    "title": "Inginer Proiectant Cablaje Auto",
-    "company": "TEAMLAND SRL",
-    "location": [
-      "Pitești",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T15:03:47Z",
-    "status": "tested",
-    "tags": [
-      "Electrotehnica",
-      "Desen tehnic"
+      "proiectare auto",
+      "dinamica auto"
     ],
     "matchPercentage": 90,
-    "reason": "Proiectarea cablajelor auto folosește direct electrotehnica și desenul tehnic, iar nivelul este entry-level."
+    "reason": "Titlul de inginer autovehicule rutiere și experiența sub 3 ani folosesc direct proiectarea și dinamica auto la nivel junior/mid."
   },
   {
     "url": "https://8ore.ro/locuri-de-munca/tehnician-programare-cad-cam-cnc-belciugatele",
@@ -66,82 +30,28 @@
     "status": "tested",
     "tags": [
       "CAD/CAM",
-      "Prelucrare mecanica"
-    ],
-    "matchPercentage": 90,
-    "reason": "Rol junior de programare CAD/CAM/CNC pentru centre de prelucrare in 5 axe, cu interpretare de desene tehnice si documentatie, in domeniul prelucrarii mecanice."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3235057",
-    "title": "INGINER AUTOVEHICULE RUTIERE",
-    "company": "INFOPRO DIGITAL AUTOMOTIVE SOCIETATE CU RASPUNDERE LIMITATĂ",
-    "location": [
-      "BUCURESTI SECTORUL 5",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-16T13:11:14Z",
-    "status": "tested",
-    "tags": [
-      "Proiectare autovehicule",
-      "Calcul autovehicule"
-    ],
-    "matchPercentage": 90,
-    "reason": "Titlul coincide cu specializarea de inginerie auto, iar cerința de sub 3 ani experiență corespunde nivelului entry-level."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3396608",
-    "title": "INGINER AUTOVEHICULE RUTIERE",
-    "company": "H ESSERS SRL",
-    "location": [
-      "MUNICIPIUL ORADEA",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-16T13:05:46Z",
-    "status": "verified",
-    "tags": [
-      "Proiectare autovehicule",
-      "Calcul autovehicule"
-    ],
-    "matchPercentage": 90,
-    "reason": "Titlul de inginer autovehicule rutiere se potrivește direct, iar experiența sub 3 ani se încadrează la nivel entry-level."
-  },
-  {
-    "url": "https://8ore.ro/locuri-de-munca/programator-cad-cam",
-    "title": "Programator CAD/CAM",
-    "company": "DYNAMIC DESIGN EUROPE RO S.R.L.",
-    "location": [
-      "Belciugatele",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T08:26:38Z",
-    "status": "tested",
-    "tags": [
-      "CAD/CAM",
-      "Prelucrare mecanică"
+      "desen tehnic"
     ],
     "matchPercentage": 88,
-    "reason": "Programarea CAD/CAM utilizează direct competențele de proiectare asistată de calculator și prelucrare mecanică, iar anunțul nu impune un nivel senior."
+    "reason": "Rol junior de programare CAD/CAM/CNC în prelucrare mecanică, cu desen tehnic și mașini-unelte."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
-    "title": "Working Student Embedded ADAS Software",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://www.irum.ro/posturi-vacante/inginer-proiectant-mecanic-angrenaje-si-transmisii-mecanice/",
+    "title": "INGINER PROIECTANT MECANIC - ANGRENAJE SI TRANSMISII MECANICE",
+    "company": "IRUM SA",
     "location": [
-      "Cluj-Napoca",
+      "Reghin",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-26T16:40:48.551Z",
-    "status": "scraped",
+    "date": "2026-11-17T11:18:37Z",
+    "status": "tested",
     "tags": [
-      "microprocesoare",
-      "programare"
+      "Transmisii",
+      "Organe masini"
     ],
     "matchPercentage": 88,
-    "reason": "Dezvoltare software embedded pentru ADAS cu microprocesoare și programare, la nivel de working student."
+    "reason": "Proiectant angrenaje și transmisii la IRUM aplică direct dimensionarea mecanismelor, calculul rezistenței și proiectarea 3D CAD."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
@@ -151,67 +61,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-26T16:40:48.551Z",
+    "date": "2026-11-27T16:26:58.831Z",
     "status": "scraped",
     "tags": [
-      "Electronica aplicata",
-      "Microprocesoare"
+      "electronica aplicata",
+      "propulsie"
     ],
     "matchPercentage": 85,
-    "reason": "Proiectarea si validarea hardware-ului pentru automotive powertrain folosesc direct electronica aplicata si sistemele cu microprocesoare, iar titlul nu indica un nivel senior."
-  },
-  {
-    "url": "https://multijobs.ro/job/asam-angajeaza-inginer-proiectant-solidworks/3731",
-    "title": "ASAM angajeaza inginer proiectant Solidworks",
-    "company": "ASAM SA",
-    "location": [
-      "Iași",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T10:49:35Z",
-    "status": "tested",
-    "tags": [
-      "proiectare CAD",
-      "proiectare 3D"
-    ],
-    "matchPercentage": 85,
-    "reason": "Post de inginer proiectant SolidWorks fără cerințe senior, care folosește direct proiectarea asistată de calculator și proiectarea 3D."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161437030-working-student-deep-learning-data-science",
-    "title": "Working student Deep Learning &amp; Data Science",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-26T16:40:48.551Z",
-    "status": "scraped",
-    "tags": [
-      "programare",
-      "sisteme control"
-    ],
-    "matchPercentage": 85,
-    "reason": "Student care dezvoltă soluții AI pentru ADAS, domeniu direct de sisteme de control auto și programare, la nivel de working student."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160562749-working-student-laboratory-support-electronics-testing",
-    "title": "Working Student Laboratory Support (Electronics Testing)",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-26T16:40:48.551Z",
-    "status": "scraped",
-    "tags": [
-      "diagnosticare",
-      "electronica"
-    ],
-    "matchPercentage": 82,
-    "reason": "Analize electronice de laborator, diagnosticare și analiza defecțiunilor componentelor, potrivite la nivel de working student."
+    "reason": "Proiectarea și validarea hardware-ului pentru powertrain auto folosesc direct electronica aplicată și sistemele de propulsie."
   },
   {
     "url": "https://eurotech-iasi.ro/tehnician-service-motoare-termice-2-si-4-timpi/",
@@ -225,83 +82,29 @@
     "date": "2026-11-17T13:40:06Z",
     "status": "tested",
     "tags": [
-      "Diagnosticare auto",
-      "Motoare termice"
+      "diagnosticare auto",
+      "ardere interna"
     ],
-    "matchPercentage": 80,
-    "reason": "Diagnosticarea și repararea motoarelor termice folosesc direct competențele de service auto și cunoașterea motoarelor cu ardere internă, iar postul de tehnician nu cere un nivel senior."
+    "matchPercentage": 85,
+    "reason": "Diagnosticarea și repararea motoarelor termice 2/4 timpi folosesc direct diagnosticarea auto și motoarele cu ardere internă, iar „cu experiență” rămâne în limitele nivelului mid."
   },
   {
-    "url": "https://www.randstad.ro/locuri-de-munca/mecanic-auto-bucuresti_bucuresti_5520/",
-    "title": "mecanic auto bucuresti",
-    "company": "RANDSTAD ROMANIA SRL",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
+    "title": "Working Student Embedded ADAS Software",
+    "company": "ROBERT BOSCH SRL",
     "location": [
-      "București",
+      "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-26T16:21:05.392Z",
+    "date": "2026-11-27T16:26:58.831Z",
     "status": "scraped",
     "tags": [
-      "diagnosticare auto",
-      "autoservice"
+      "Programare",
+      "Microprocesoare"
     ],
     "matchPercentage": 78,
-    "reason": "Postul de mecanic auto foloseste direct cunostintele de diagnosticare si reparatii din service, la nivel entry-level."
-  },
-  {
-    "url": "https://www.jobradar24.ro/anunt/mecanic-auto-in-vanatori-neamt-vdvgrj",
-    "title": "Mecanic auto in Vanatori-Neamt",
-    "company": "DALA DSC HR S.R.L.",
-    "location": [
-      "Targu Neamt",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T15:36:24Z",
-    "status": "tested",
-    "tags": [
-      "diagnosticare auto",
-      "autoservice"
-    ],
-    "matchPercentage": 76,
-    "reason": "Reparatiile autoturismelor si camioanelor folosesc direct competentele de tehnici de diagnosticare auto si service."
-  },
-  {
-    "url": "https://www.publi24.ro/anunturi/locuri-de-munca/constructii-arhitectura-design/ingineri/anunt/tehnician-service-scule-pneumatice-si-hidraulice/gfg21di132h372hdee43f2eege41630g.html",
-    "title": "Tehnician service scule pneumatice si hidraulice",
-    "company": "PUBLI24 DIGITAL S.R.L.",
-    "location": [
-      "Popesti-Leordeni",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T12:40:38Z",
-    "status": "tested",
-    "tags": [
-      "Hidraulica",
-      "Pneumatica"
-    ],
-    "matchPercentage": 75,
-    "reason": "Service-ul sculelor pneumatice și hidraulice folosește direct hidraulica și pneumatica, fără experiență anterioară."
-  },
-  {
-    "url": "https://www.publi24.ro/anunturi/locuri-de-munca/constructii-arhitectura-design/electricieni/anunt/tehnician-service-scule-pneumatice-si-hidraulice/gh661d85de65731014e46498ef17d3h4.html",
-    "title": "Tehnician service scule pneumatice si hidraulice",
-    "company": "PUBLI24 DIGITAL S.R.L.",
-    "location": [
-      "Popesti-Leordeni",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T10:02:07Z",
-    "status": "tested",
-    "tags": [
-      "Hidraulica",
-      "Pneumatica"
-    ],
-    "matchPercentage": 75,
-    "reason": "Același post de service hidraulic și pneumatic cere 1-3 ani experiență, nivel junior potrivit."
+    "reason": "Stagiu in software embedded ADAS, potrivit nivelului si relevant pentru competentele de programare si sisteme cu microprocesoare."
   },
   {
     "url": "https://www.auto1-group.com/en/jobs/specialist-inspec-ie-vehicule-germania-cazare-asigurat-f-m-x-50822",
@@ -318,61 +121,8 @@
       "diagnosticare auto",
       "incercari auto"
     ],
-    "matchPercentage": 70,
-    "reason": "Inspectia vehiculelor foloseste direct cunostintele de diagnosticare si identificare a defectiunilor, la nivel de intrare in cariera."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3202639",
-    "title": "TEHNICIAN PRESTATII VEHICULE",
-    "company": "MOLDOSERVICE SRL",
-    "location": [
-      "BICAZ",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-16T13:11:14Z",
-    "status": "verified",
-    "tags": [
-      "diagnosticare auto",
-      "service auto"
-    ],
-    "matchPercentage": 70,
-    "reason": "Service auto cu diagnoză și revizii, domeniu direct relevant, iar cerința sub 3 ani experiență corespunde unui post entry-level."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3177515",
-    "title": "OPERATOR LA MASINI-UNELTE CU COMANDA NUMERICA",
-    "company": "MECANICA - C.D. SRL",
-    "location": [
-      "ZALAU",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-16T13:11:14Z",
-    "status": "verified",
-    "tags": [
-      "Prelucrare mecanica",
-      "Control dimensional"
-    ],
-    "matchPercentage": 70,
-    "reason": "Operarea mașinilor-unelte cu comandă numerică folosește direct prelucrarea mecanică și controlul dimensional, la nivel junior."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3441049",
-    "title": "LABORANT DETERMINARI FIZICO-MECANICE",
-    "company": "MICHELIN ROMANIA S.A.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-26T16:00:20.226Z",
-    "status": "scraped",
-    "tags": [
-      "Rezistenta materialelor",
-      "Tehnologia materialelor"
-    ],
-    "matchPercentage": 70,
-    "reason": "Determinările fizico-mecanice de la Michelin folosesc rezistența materialelor și tehnologia materialelor, la nivel entry-level."
+    "matchPercentage": 75,
+    "reason": "Inspecția vehiculelor folosește direct diagnosticarea auto și încercările autovehiculelor, la nivel de specialist fără experiență îndelungată impusă."
   },
   {
     "url": "https://www.bestjobs.eu/loc-de-munca/tehnician-tehnolog-prelucrari-mecanice-aschiere-1",
@@ -389,25 +139,169 @@
       "Prelucrare mecanica",
       "Masini-unelte"
     ],
-    "matchPercentage": 70,
-    "reason": "Tehnicianul/tehnologul pentru prelucrări prin așchiere folosește direct prelucrarea mecanică și tehnologia materialelor."
+    "matchPercentage": 75,
+    "reason": "Tehnician/tehnolog pentru prelucrări mecanice prin așchiere aplică prelucrarea mecanică și cunoștințele de mașini-unelte."
   },
   {
-    "url": "https://ro.gigroup.com/job-detail/bucuresti-sectorul-3-bucuresti-mecanic-auto-mecanic-vehicule-comerciale-olanda/14735/",
-    "title": "Mecanic Auto / Mecanic Vehicule Comerciale - Olanda",
-    "company": "GI GROUP STAFFING COMPANY SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3456740",
+    "title": "MECANIC AUTO",
+    "company": "VERTATEL INTERNATIONAL S.R.L.",
+    "location": [
+      "MAGURELE",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-27T16:23:16Z",
+    "status": "scraped",
+    "tags": [
+      "diagnosticare auto",
+      "identificare defectiuni"
+    ],
+    "matchPercentage": 70,
+    "reason": "Rol entry-level de mecanic auto în service, cu diagnosticare și identificare a defectiunilor, deși descrierea sarcinilor e sumară."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3447127",
+    "title": "MECANIC AUTO",
+    "company": "VERTATEL INTERNATIONAL S.R.L.",
+    "location": [
+      "MAGURELE",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-27T16:23:16Z",
+    "status": "scraped",
+    "tags": [
+      "diagnosticare auto",
+      "identificare defectiuni"
+    ],
+    "matchPercentage": 70,
+    "reason": "Rol entry-level de mecanic auto în service, cu diagnosticare și identificare a defectiunilor, deși descrierea sarcinilor e sumară."
+  },
+  {
+    "url": "https://www.jobradar24.ro/anunt/mecanic-auto-in-vanatori-neamt-vdvgrj",
+    "title": "Mecanic auto in Vanatori-Neamt",
+    "company": "DALA DSC HR S.R.L.",
+    "location": [
+      "Targu Neamt",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-17T15:36:24Z",
+    "status": "tested",
+    "tags": [
+      "diagnosticare auto",
+      "identificare defectiuni"
+    ],
+    "matchPercentage": 70,
+    "reason": "Reparațiile de autoturisme și camioane folosesc direct diagnosticarea auto și identificarea defectelor, deși se cere experiență anterioară."
+  },
+  {
+    "url": "https://www.publi24.ro/anunturi/locuri-de-munca/constructii-arhitectura-design/ingineri/anunt/tehnician-service-scule-pneumatice-si-hidraulice/gfg21di132h372hdee43f2eege41630g.html",
+    "title": "Tehnician service scule pneumatice si hidraulice",
+    "company": "PUBLI24 DIGITAL S.R.L.",
+    "location": [
+      "Popesti-Leordeni",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-17T12:40:38Z",
+    "status": "tested",
+    "tags": [
+      "Hidraulica",
+      "Pneumatica"
+    ],
+    "matchPercentage": 70,
+    "reason": "Service pentru scule hidraulice și pneumatice folosește direct competențele de hidraulică și pneumatică la nivel entry-level."
+  },
+  {
+    "url": "https://www.publi24.ro/anunturi/locuri-de-munca/constructii-arhitectura-design/electricieni/anunt/tehnician-service-scule-pneumatice-si-hidraulice/gh661d85de65731014e46498ef17d3h4.html",
+    "title": "Tehnician service scule pneumatice si hidraulice",
+    "company": "PUBLI24 DIGITAL S.R.L.",
+    "location": [
+      "Popesti-Leordeni",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-17T10:02:07Z",
+    "status": "tested",
+    "tags": [
+      "Hidraulica",
+      "Pneumatica"
+    ],
+    "matchPercentage": 70,
+    "reason": "Același rol de service scule hidraulice și pneumatice, cu 1-3 ani experiență, potrivit pentru nivel junior."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3441049",
+    "title": "LABORANT DETERMINARI FIZICO-MECANICE",
+    "company": "MICHELIN ROMANIA S.A.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-27T15:49:12.094Z",
+    "status": "scraped",
+    "tags": [
+      "Rezistenta materiale",
+      "Materiale"
+    ],
+    "matchPercentage": 70,
+    "reason": "Laborant la Michelin pentru determinări fizico-mecanice aplică rezistența materialelor într-o companie din industria auto."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161437030-working-student-deep-learning-data-science",
+    "title": "Working student Deep Learning &amp; Data Science",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-27T16:26:58.831Z",
+    "status": "scraped",
+    "tags": [
+      "Programare",
+      "Modelare matematica"
+    ],
+    "matchPercentage": 68,
+    "reason": "Stagiu in deep learning pentru ADAS, partial relevant prin programare si modelare, desi axat mai mult pe data science."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3202639",
+    "title": "TEHNICIAN PRESTATII VEHICULE",
+    "company": "MOLDOSERVICE SRL",
+    "location": [
+      "BICAZ",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-16T13:11:14Z",
+    "status": "verified",
+    "tags": [
+      "Diagnosticare auto",
+      "Identificare defectiuni"
+    ],
+    "matchPercentage": 65,
+    "reason": "Tehnician în prestații vehicule cu sub 3 ani experiență, domeniu diagnostica și service auto, potrivire parțială."
+  },
+  {
+    "url": "https://www.randstad.ro/locuri-de-munca/mecanic-trotinete-electrice_bucuresti_5527/",
+    "title": "mecanic trotinete electrice",
+    "company": "RANDSTAD ROMANIA SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-17T12:58:06Z",
-    "status": "tested",
+    "date": "2026-11-27T16:05:55.148Z",
+    "status": "scraped",
     "tags": [
-      "diagnosticare auto"
+      "diagnosticare auto",
+      "vehicule electrice"
     ],
-    "matchPercentage": 68,
-    "reason": "Mecanica auto pentru vehicule comerciale valorifica competentele de diagnosticare si service auto, fara cerinta de senioritate."
+    "matchPercentage": 65,
+    "reason": "Mecanică de trotinete electrice cu diagnosticare și reparații, domeniu parțial relevant și nivel entry-level."
   },
   {
     "url": "https://www.teamland.ro/apply.php?id=965",
@@ -421,11 +315,11 @@
     "date": "2026-11-17T11:34:09Z",
     "status": "tested",
     "tags": [
-      "Rezistenta materialelor",
-      "Tehnologia materialelor"
+      "Rezistenta materiale",
+      "Materiale"
     ],
     "matchPercentage": 65,
-    "reason": "Laborantul pentru determinări fizico-mecanice folosește rezistența și tehnologia materialelor, potrivit ca nivel."
+    "reason": "Laborant determinări fizico-mecanice folosește rezistența materialelor, deși rolul este de laborant și nu de inginer."
   },
   {
     "url": "https://www.teamland.ro/apply.php?id=1246",
@@ -439,29 +333,11 @@
     "date": "2026-11-17T10:28:12Z",
     "status": "tested",
     "tags": [
-      "Rezistenta materialelor",
-      "Tehnologia materialelor"
+      "Rezistenta materiale",
+      "Materiale"
     ],
     "matchPercentage": 65,
-    "reason": "Laborantul pentru determinări fizico-mecanice vizează testarea materialelor, la nivel entry-level."
-  },
-  {
-    "url": "https://multijobs.ro/job/tehnician-mentenanta/2848",
-    "title": "Tehnician mentenanta",
-    "company": "DONA. LOGISTICA S.A.",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-17T11:34:09Z",
-    "status": "tested",
-    "tags": [
-      "Electrotehnică",
-      "Hidraulică"
-    ],
-    "matchPercentage": 65,
-    "reason": "Întreținerea echipamentelor valorifică parțial cunoștințele mele de electrotehnică și hidraulică, la nivel de tehnician debutant."
+    "reason": "Laborant determinări fizico-mecanice prin agenție de staffing, aplică rezistența materialelor la nivel entry-level."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162476972-working-student-production-maintenance",
@@ -471,31 +347,30 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-26T16:40:48.551Z",
+    "date": "2026-11-27T16:26:58.831Z",
     "status": "scraped",
     "tags": [
-      "pneumatica",
-      "electrotehnica"
+      "Electrotehnica",
+      "Masini-unelte"
     ],
     "matchPercentage": 65,
-    "reason": "Working student în întreținere cu verificări de scurgeri de aer și securitate electrică, folosind direct pneumatica și electrotehnica."
+    "reason": "Stagiu in mentenanta productie cu inspectii tehnice si activitati de siguranta electrica, partial relevant pentru profilul tehnic."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3456740",
-    "title": "MECANIC AUTO",
-    "company": "VERTATEL INTERNATIONAL S.R.L.",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155250460-mecanic",
+    "title": "Mecanic",
+    "company": "ROBERT BOSCH SRL",
     "location": [
-      "MAGURELE",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-11-26T16:37:54Z",
+    "date": "2026-11-27T16:26:58.831Z",
     "status": "scraped",
     "tags": [
-      "Diagnosticare auto",
-      "Service auto"
+      "control dimensional",
+      "masini-unelte"
     ],
-    "matchPercentage": 62,
-    "reason": "Pozitie entry-level, cu 0 ani experienta, de mecanic auto in domeniul diagnosticarii si service-ului auto."
+    "matchPercentage": 60,
+    "reason": "Întreținerea mașinilor de producție folosește doar parțial controlul dimensional și cunoașterea mașinilor-unelte."
   }
 ]
