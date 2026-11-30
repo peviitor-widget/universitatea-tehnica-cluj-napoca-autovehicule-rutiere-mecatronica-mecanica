@@ -1,1 +1,320 @@
-[]
+[
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3455809",
+    "title": "PROIECTANT INGINER MECANIC",
+    "company": "EUROART SRL",
+    "location": [
+      "Craiova",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.922Z",
+    "status": "scraped",
+    "tags": [
+      "Proiectare",
+      "CAD"
+    ],
+    "matchPercentage": 85,
+    "reason": "Poziție entry-level de proiectant mecanic care folosește direct proiectarea organelor de mașini, desenul tehnic și CAD-ul, la sub 3 ani experiență."
+  },
+  {
+    "url": "https://teamtailor.salesconsulting.ro/jobs/8761361-test-lab-technician-engineer",
+    "title": "Test Lab Technician / Engineer",
+    "company": "SALES CONSULTING SRL",
+    "location": [
+      "Sibiu",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.089Z",
+    "status": "scraped",
+    "tags": [
+      "testare",
+      "hidraulica"
+    ],
+    "matchPercentage": 85,
+    "reason": "Testele functionale si de durabilitate pe standuri servohidraulice, cu montaj, programe de test si etalonare, folosesc direct competentele de incercare si hidraulica la nivel entry-level."
+  },
+  {
+    "url": "https://teamtailor.salesconsulting.ro/jobs/8760007-test-engineer",
+    "title": "Test Engineer",
+    "company": "SALES CONSULTING SRL",
+    "location": [
+      "Sibiu",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.089Z",
+    "status": "scraped",
+    "tags": [
+      "testare",
+      "diagnosticare"
+    ],
+    "matchPercentage": 80,
+    "reason": "Planificarea testelor de dezvoltare, prepararea esanturilor, masuratorile si analiza defectiunilor se potrivesc competintelor de incercare si diagnosticare, fara cerinte de senioritate."
+  },
+  {
+    "url": "https://silverhand.ro/job/operator-cnc-strung-industria-auto-germania-m-f-nb",
+    "title": "Operator CNC strung – industria auto (Germania) (m / f / nb)",
+    "company": "SILVERHAND.RO SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.924Z",
+    "status": "scraped",
+    "tags": [
+      "Prelucrare mecanica",
+      "Control dimensional"
+    ],
+    "matchPercentage": 75,
+    "reason": "Operarea strungurilor CNC pentru piese auto folosește direct prelucrarea mecanică, controlul dimensional și desenul tehnic, fără cerință de senioriat."
+  },
+  {
+    "url": "https://aeronamic.com/vacancy/fpga-design-engineer-2",
+    "title": "FPGA Design Engineer",
+    "company": "AERONAMIC EASTERN EUROPE SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.506Z",
+    "status": "scraped",
+    "tags": [
+      "Electronica",
+      "Programare"
+    ],
+    "matchPercentage": 75,
+    "reason": "Proiectarea și testarea firmware-ului FPGA folosesc direct electronica aplicată și programarea, fără cerință de experiență îndelungată."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3264839",
+    "title": "INGINER MECANIC",
+    "company": "REAL TEST SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.570Z",
+    "status": "scraped",
+    "tags": [
+      "organe masini",
+      "rezistenta"
+    ],
+    "matchPercentage": 75,
+    "reason": "Pozitia de inginer mecanic cere studii superioare si sub 3 ani experienta, compatibil cu competentele de organe de masini si rezistenta materialelor."
+  },
+  {
+    "url": "https://silverhand.ro/job/mecanic-camioane-olanda-m-f-nb",
+    "title": "Mecanic camioane (Olanda) (m / f / nb)",
+    "company": "SILVERHAND.RO SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.925Z",
+    "status": "scraped",
+    "tags": [
+      "Diagnosticare",
+      "Omologare"
+    ],
+    "matchPercentage": 70,
+    "reason": "Întreținerea și diagnosticarea camioanelor, inclusiv inspecțiile APK, folosesc direct competențele de diagnosticare auto și omologare."
+  },
+  {
+    "url": "https://monnoyeur.wd103.myworkdayjobs.com/Monnoyeur/job/CRAIOVA/Tehnician-Service_JR1440",
+    "title": "Tehnician Service",
+    "company": "IPSO SRL",
+    "location": [
+      "Craiova",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.901Z",
+    "status": "scraped",
+    "tags": [
+      "Diagnosticare",
+      "Incercari"
+    ],
+    "matchPercentage": 70,
+    "reason": "Teste funcționale, diagnoză aprofundată, reparații și calibrare hardware conform documentației tehnice, nivel entry."
+  },
+  {
+    "url": "https://monnoyeur.wd103.myworkdayjobs.com/Monnoyeur/job/BRAILA-IPS/Tehnician-Service-Braila_JR1596-1",
+    "title": "Tehnician Service Braila",
+    "company": "IPSO SRL",
+    "location": [
+      "Brăila",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.901Z",
+    "status": "scraped",
+    "tags": [
+      "Diagnosticare",
+      "Electrotehnica"
+    ],
+    "matchPercentage": 70,
+    "reason": "Diagnoză, teste de performanță, mentenanță și calibrare hardware la nivel de început, pe utilaje agricole."
+  },
+  {
+    "url": "https://monnoyeur.wd103.myworkdayjobs.com/Monnoyeur/job/CRAIOVA-IPS/Tehnician-Service_JR3405",
+    "title": "Tehnician Service",
+    "company": "IPSO SRL",
+    "location": [
+      "Craiova",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.901Z",
+    "status": "scraped",
+    "tags": [
+      "Diagnosticare",
+      "Hidraulica"
+    ],
+    "matchPercentage": 68,
+    "reason": "Service și reparații de utilaje cu diagnoză, mecanică, hidraulică și electricitate, la nivel de început, în domeniu înrudit cu service-ul auto."
+  },
+  {
+    "url": "https://monnoyeur.wd103.myworkdayjobs.com/Monnoyeur/job/ALEXANDRIA-IPS/Mecanic-Service---utilaje-agricole_JR1391",
+    "title": "Mecanic Service - utilaje agricole",
+    "company": "IPSO SRL",
+    "location": [
+      "Alexandria",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.901Z",
+    "status": "scraped",
+    "tags": [
+      "Diagnosticare",
+      "Mecanica"
+    ],
+    "matchPercentage": 68,
+    "reason": "Mecanic service cu întreținere, diagnoză și reparații folosind mecanică, hidraulică și electricitate, nivel entry."
+  },
+  {
+    "url": "https://monnoyeur.wd103.myworkdayjobs.com/Monnoyeur/job/ORADEA-IPS/Tehnician-Service_JR3005",
+    "title": "Tehnician Service",
+    "company": "IPSO SRL",
+    "location": [
+      "Oradea",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.901Z",
+    "status": "scraped",
+    "tags": [
+      "Diagnosticare",
+      "Electrotehnica"
+    ],
+    "matchPercentage": 68,
+    "reason": "Tehnician service la client cu diagnoză mecanică, hidraulică și electrică/electronică, potrivit ca nivel, domeniu parțial înrudit."
+  },
+  {
+    "url": "https://monnoyeur.wd103.myworkdayjobs.com/Monnoyeur/job/TARGU-MURES-IPS/Tehnician-Service_JR3267",
+    "title": "Tehnician Service",
+    "company": "IPSO SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.900Z",
+    "status": "scraped",
+    "tags": [
+      "Diagnosticare",
+      "Hidraulica"
+    ],
+    "matchPercentage": 68,
+    "reason": "Service utilaje agricole cu diagnoză și reparații în mecanică/hidraulică, nivel de început, domeniu înrudit."
+  },
+  {
+    "url": "https://monnoyeur.wd103.myworkdayjobs.com/Monnoyeur/job/CRAIOVA-IPS/Tehnician-Service_JR2632",
+    "title": "Tehnician Service",
+    "company": "IPSO SRL",
+    "location": [
+      "Craiova",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.900Z",
+    "status": "scraped",
+    "tags": [
+      "Diagnosticare",
+      "Electrotehnica"
+    ],
+    "matchPercentage": 68,
+    "reason": "Tehnician service cu recepție, punere în funcțiune, diagnoză și reparații, competențe mecanice parțial aplicabile."
+  },
+  {
+    "url": "https://monnoyeur.wd103.myworkdayjobs.com/Monnoyeur/job/ALBA-IULIA/Tehnician-Service_JR2634",
+    "title": "Tehnician Service",
+    "company": "IPSO SRL",
+    "location": [
+      "Alba Iulia",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.900Z",
+    "status": "scraped",
+    "tags": [
+      "Diagnosticare",
+      "Mecanica"
+    ],
+    "matchPercentage": 68,
+    "reason": "Service la client cu diagnoză, reparații și cunoștințe de mecanică, hidraulică și electricitate, nivel entry."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3456910",
+    "title": "TEHNICIAN MENTENANTA ELECTROMECANICA – AUTOMATICA ECHIPAMENTE INDUSTRIALE",
+    "company": "L AUTO SRL",
+    "location": [
+      "Târgu Jiu",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.923Z",
+    "status": "scraped",
+    "tags": [
+      "Automatizari",
+      "Electrotehnica"
+    ],
+    "matchPercentage": 65,
+    "reason": "Mentenanța electromechanică și automatizarea echipamentelor folosesc parțial electrotehnica și teoria sistemelor, iar experiența e sub 3 ani."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3163827",
+    "title": "MECANIC AUTO",
+    "company": "REAL TEST SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.570Z",
+    "status": "scraped",
+    "tags": [
+      "diagnosticare",
+      "autoservice"
+    ],
+    "matchPercentage": 65,
+    "reason": "Service-ul auto si identificarea defectiunilor intrn domeniul vizat, iar cerinta de 0 ani experienta e entry-level, desi rolul e mai degraba de meserie decat de inginerie."
+  },
+  {
+    "url": "https://simtel.ro/cariere/inginer-proiectare-civila-mecanica-ofertare",
+    "title": "Inginer Proiectare Civila / Mecanica – Ofertare",
+    "company": "SIMTEL GRUP SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.535Z",
+    "status": "scraped",
+    "tags": [
+      "Analiza structurala",
+      "Desen tehnic"
+    ],
+    "matchPercentage": 60,
+    "reason": "Proiectarea la nivel de ofertă include verificări de structuri metalice și desen tehnic, folosind parțial analiza structurală, fără cerință de senioriat."
+  }
+]
