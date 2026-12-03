@@ -1,21 +1,21 @@
 [
   {
-    "url": "https://teamtailor.salesconsulting.ro/jobs/8761361-test-lab-technician-engineer",
-    "title": "Test Lab Technician / Engineer",
-    "company": "SALES CONSULTING SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3458919",
+    "title": "MECANIC AUTO",
+    "company": "MOBEL AUTO SRL",
     "location": [
-      "Sibiu",
+      "Blejoi",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:38:03.544Z",
+    "date": "2026-11-30T07:37:12.924Z",
     "status": "scraped",
     "tags": [
-      "Testare auto",
-      "Hidraulica"
+      "diagnosticare auto",
+      "service auto"
     ],
-    "matchPercentage": 82,
-    "reason": "Testare funcțională și de durabilitate pe standuri servohidraulice pentru amortizoare, direct în domeniul auto."
+    "matchPercentage": 85,
+    "reason": "Mecanic auto cu putina experienta, potrivire directa pe diagnosticare si service auto."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3455809",
@@ -29,11 +29,64 @@
     "date": "2026-11-30T07:37:12.922Z",
     "status": "scraped",
     "tags": [
-      "proiectare 3D",
-      "organe de masini"
+      "Organe de masini",
+      "CAD/CAE"
     ],
-    "matchPercentage": 78,
-    "reason": "Proiectant inginer mecanic entry-level, foloseste proiectarea mecanica, CAD si rezistenta materialelor."
+    "matchPercentage": 82,
+    "reason": "Post de proiectant inginer mecanic pentru sub 3 ani experiență, potrivit pentru proiectare mecanică și CAD."
+  },
+  {
+    "url": "https://www.randstad.ro/locuri-de-munca/mecanic-auto-bucuresti_bucuresti_5520/",
+    "title": "mecanic auto bucuresti",
+    "company": "RANDSTAD ROMANIA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-02T01:08:26.097Z",
+    "status": "scraped",
+    "tags": [
+      "diagnosticare auto",
+      "service auto"
+    ],
+    "matchPercentage": 80,
+    "reason": "Mecanic auto, foloseste direct diagnosticarea si service-ul auto."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
+    "title": "Electronics Hardware Design Engineer",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-02T01:50:37.348Z",
+    "status": "scraped",
+    "tags": [
+      "electronica aplicata",
+      "powertrain auto"
+    ],
+    "matchPercentage": 76,
+    "reason": "Proiectare electronica hardware pentru powertrain auto, foloseste electronica aplicata si cunostinte auto la nivel entry/mid."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166661",
+    "title": "OPERATOR LA MASINI-UNELTE CU COMANDA NUMERICA",
+    "company": "AEROSTAR SA",
+    "location": [
+      "BACAU",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-02T01:29:15.555Z",
+    "status": "scraped",
+    "tags": [
+      "prelucrare mecanica",
+      "masini-unelte"
+    ],
+    "matchPercentage": 76,
+    "reason": "Operator CNC in fabricatie, potrivit pregatirii de prelucrare mecanica si masini-unelte."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
@@ -44,31 +97,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:51:36.823Z",
+    "date": "2026-12-02T01:50:37.348Z",
     "status": "scraped",
     "tags": [
-      "Microprocesoare",
-      "Sisteme de control"
+      "Sisteme control auto",
+      "Microprocesoare"
     ],
-    "matchPercentage": 72,
-    "reason": "Working student embedded ADAS, folosește microprocesoare și sisteme de control auto."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
-    "title": "Electronics Hardware Design Engineer",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-30T18:51:36.822Z",
-    "status": "scraped",
-    "tags": [
-      "electronica aplicata",
-      "electrotehnica"
-    ],
-    "matchPercentage": 68,
-    "reason": "Proiectare hardware electronica pentru powertrain auto, potrivire partiala pe electronica si electrotehnica la nivel de inginer."
+    "matchPercentage": 75,
+    "reason": "Dezvoltarea software embedded pentru ADAS auto valorifică microprocesoarele și sistemele de control auto."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3441049",
@@ -81,63 +117,46 @@
     "date": "2026-11-30T17:46:09.841Z",
     "status": "scraped",
     "tags": [
-      "Tehnologia materialelor",
-      "Rezistenta materialelor"
+      "Materiale",
+      "Incercari"
     ],
-    "matchPercentage": 68,
-    "reason": "Laborant determinari fizico-mecanice in industria anvelopelor, foloseste cunostinte de materiale si incercari mecanice la nivel entry."
+    "matchPercentage": 66,
+    "reason": "Determinari fizico-mecanice in productia de anvelope, relevante pentru materiale si incercari, cu experienta redusa ceruta."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160562749-working-student-laboratory-support-electronics-testing",
-    "title": "Working Student Laboratory Support (Electronics Testing)",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://www.erbasu.ro/job/mecanic-intretinere-utilaje-si-autocamioane",
+    "title": "MECANIC INTRETINERE UTILAJE SI AUTOCAMIOANE - Construcții Erbașu",
+    "company": "ERBAŞU CIVIL CONSTRUCT S.A.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-30T18:51:36.823Z",
+    "date": "2026-12-02T14:31:25.635Z",
     "status": "scraped",
     "tags": [
-      "Electronică aplicată",
-      "Diagnosticare"
+      "Diagnosticare auto",
+      "Hidraulica"
     ],
-    "matchPercentage": 66,
-    "reason": "Working student în testare electronică și analiză de defecte, relevant pentru electronică aplicată și diagnosticare."
+    "matchPercentage": 65,
+    "reason": "Întreținerea autocamioanelor și utilajelor folosește diagnosticarea și service-ul auto, dar rolul este tehnic de execuție."
   },
   {
-    "url": "https://www.randstad.ro/locuri-de-munca/mecanic-trotinete-electrice_bucuresti_5527/",
-    "title": "mecanic trotinete electrice",
-    "company": "RANDSTAD ROMANIA SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166487",
+    "title": "INGINER MECANIC",
+    "company": "AEROSTAR SA",
     "location": [
-      "București",
+      "BACAU",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:18:10.139Z",
+    "date": "2026-12-02T01:29:15.555Z",
     "status": "scraped",
     "tags": [
-      "Autovehicule electrice",
-      "Diagnostica"
+      "organe de masini",
+      "CAD/CAE"
     ],
     "matchPercentage": 65,
-    "reason": "Post de mecanic pentru trotinete electrice, foloseste mecanica si diagnosticarea electrica la nivel entry-level."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155250460-mecanic",
-    "title": "Mecanic",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-30T18:51:36.823Z",
-    "status": "scraped",
-    "tags": [
-      "prelucrare mecanica",
-      "control dimensional"
-    ],
-    "matchPercentage": 63,
-    "reason": "Repararea si intretinerea masinilor de fabricatie foloseste cunostinte de prelucrare mecanica si control dimensional, dar este rol de tehnician de mentenanta."
+    "reason": "Inginer mecanic cu experiență sub 3 ani, folosește competențe de organe de mașini și proiectare CAD, domeniu mecanic parțial apropiat."
   },
   {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161437030-working-student-deep-learning-data-science",
@@ -148,49 +167,48 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:51:36.823Z",
+    "date": "2026-12-02T01:50:37.348Z",
     "status": "scraped",
     "tags": [
       "Programare",
       "Metode numerice"
     ],
-    "matchPercentage": 62,
-    "reason": "Working student în ADAS auto cu programare și modelare numerică, potrivire parțială pe competențe."
+    "matchPercentage": 65,
+    "reason": "Dezvoltarea de soluții AI pentru ADAS auto se potrivește parțial prin programare și modelare numerică, dar accentul este pe data science."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166687",
-    "title": "LACATUS MECANIC",
-    "company": "AEROSTAR SA",
+    "url": "https://www.randstad.ro/locuri-de-munca/mecanic-trotinete-electrice_bucuresti_5527/",
+    "title": "mecanic trotinete electrice",
+    "company": "RANDSTAD ROMANIA SRL",
     "location": [
-      "BACAU",
+      "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:36:22.874Z",
+    "date": "2026-12-02T01:08:26.097Z",
     "status": "scraped",
     "tags": [
-      "prelucrare mecanica",
-      "organe de masini"
+      "Diagnosticare",
+      "Vehicule electrice"
     ],
-    "matchPercentage": 60,
-    "reason": "Lacatus mecanic in fabricatia aerospatiala, potrivire partiala pe prelucrare mecanica si organe de masini."
+    "matchPercentage": 62,
+    "reason": "Service mecanic pentru trotinete electrice, relevant partial pentru diagnosticare si propulsie electrica la nivel de inceput."
   },
   {
-    "url": "https://teamtailor.salesconsulting.ro/jobs/8792332-electrician-intretinere-si-reparatii",
-    "title": "Electrician intretinere si reparatii",
-    "company": "SALES CONSULTING SRL",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162476972-working-student-production-maintenance",
+    "title": "Working Student - Production Maintenance",
+    "company": "ROBERT BOSCH SRL",
     "location": [
-      "Satu Mare",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-11-30T18:38:03.544Z",
+    "date": "2026-12-02T01:50:37.348Z",
     "status": "scraped",
     "tags": [
       "Electrotehnica",
-      "Diagnostica"
+      "Mecanica fluidelor"
     ],
-    "matchPercentage": 60,
-    "reason": "Diagnosticarea si intretinerea electrica a utilajelor folosesc electrotehnica si masurarea, potrivire partiala."
+    "matchPercentage": 62,
+    "reason": "Working student în mentenanță tehnică, cu inspecții, verificări de siguranță electrică și etanșeitate, parțial relevante."
   }
 ]
