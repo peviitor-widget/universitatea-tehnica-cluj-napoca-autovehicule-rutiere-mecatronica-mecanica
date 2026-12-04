@@ -1,21 +1,39 @@
 [
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3458919",
-    "title": "MECANIC AUTO",
-    "company": "MOBEL AUTO SRL",
+    "url": "https://teamtailor.salesconsulting.ro/jobs/8761361-test-lab-technician-engineer",
+    "title": "Test Lab Technician / Engineer",
+    "company": "SALES CONSULTING SRL",
     "location": [
-      "Blejoi",
+      "Sibiu",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T07:37:12.924Z",
+    "date": "2026-12-03T17:59:31.991Z",
     "status": "scraped",
     "tags": [
-      "diagnosticare auto",
-      "service auto"
+      "Testare auto",
+      "Sisteme hidraulice"
     ],
-    "matchPercentage": 85,
-    "reason": "Mecanic auto cu putina experienta, potrivire directa pe diagnosticare si service auto."
+    "matchPercentage": 82,
+    "reason": "Testare functionala si de durabilitate pe standuri servohidraulice pentru amortizoare, potrivire directa pe testare auto."
+  },
+  {
+    "url": "https://teamtailor.salesconsulting.ro/jobs/8760007-test-engineer",
+    "title": "Test Engineer",
+    "company": "SALES CONSULTING SRL",
+    "location": [
+      "Sibiu",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.991Z",
+    "status": "scraped",
+    "tags": [
+      "Testare auto",
+      "Omologare"
+    ],
+    "matchPercentage": 82,
+    "reason": "Testarea de produse si prototipuri auto, cu analiza defectiunilor si echipamente de masurare, se potriveste direct domeniului si nivelului tau."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3455809",
@@ -26,189 +44,66 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T07:37:12.922Z",
+    "date": "2026-12-03T17:59:31.953Z",
     "status": "scraped",
     "tags": [
       "Organe de masini",
       "CAD/CAE"
     ],
-    "matchPercentage": 82,
-    "reason": "Post de proiectant inginer mecanic pentru sub 3 ani experiență, potrivit pentru proiectare mecanică și CAD."
+    "matchPercentage": 78,
+    "reason": "Inginer proiectant mecanic cu sub 3 ani experienta, potrivit pentru proiectare mecanica si CAD."
   },
   {
-    "url": "https://www.randstad.ro/locuri-de-munca/mecanic-auto-bucuresti_bucuresti_5520/",
-    "title": "mecanic auto bucuresti",
-    "company": "RANDSTAD ROMANIA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:08:26.097Z",
-    "status": "scraped",
-    "tags": [
-      "diagnosticare auto",
-      "service auto"
-    ],
-    "matchPercentage": 80,
-    "reason": "Mecanic auto, foloseste direct diagnosticarea si service-ul auto."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
-    "title": "Electronics Hardware Design Engineer",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://pompeulei.ro/cariere/mecanic-auto",
+    "title": "Mecanic auto",
+    "company": "POMPEULEI S.R.L.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
-    "status": "scraped",
-    "tags": [
-      "electronica aplicata",
-      "powertrain auto"
-    ],
-    "matchPercentage": 76,
-    "reason": "Proiectare electronica hardware pentru powertrain auto, foloseste electronica aplicata si cunostinte auto la nivel entry/mid."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166661",
-    "title": "OPERATOR LA MASINI-UNELTE CU COMANDA NUMERICA",
-    "company": "AEROSTAR SA",
-    "location": [
-      "BACAU",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:29:15.555Z",
-    "status": "scraped",
-    "tags": [
-      "prelucrare mecanica",
-      "masini-unelte"
-    ],
-    "matchPercentage": 76,
-    "reason": "Operator CNC in fabricatie, potrivit pregatirii de prelucrare mecanica si masini-unelte."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161438539-working-student-embedded-adas-software",
-    "title": "Working Student Embedded ADAS Software",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
-    "status": "scraped",
-    "tags": [
-      "Sisteme control auto",
-      "Microprocesoare"
-    ],
-    "matchPercentage": 75,
-    "reason": "Dezvoltarea software embedded pentru ADAS auto valorifică microprocesoarele și sistemele de control auto."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3441049",
-    "title": "LABORANT DETERMINARI FIZICO-MECANICE",
-    "company": "MICHELIN ROMANIA S.A.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-30T17:46:09.841Z",
-    "status": "scraped",
-    "tags": [
-      "Materiale",
-      "Incercari"
-    ],
-    "matchPercentage": 66,
-    "reason": "Determinari fizico-mecanice in productia de anvelope, relevante pentru materiale si incercari, cu experienta redusa ceruta."
-  },
-  {
-    "url": "https://www.erbasu.ro/job/mecanic-intretinere-utilaje-si-autocamioane",
-    "title": "MECANIC INTRETINERE UTILAJE SI AUTOCAMIOANE - Construcții Erbașu",
-    "company": "ERBAŞU CIVIL CONSTRUCT S.A.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-02T14:31:25.635Z",
+    "date": "2026-12-03T17:59:32.046Z",
     "status": "scraped",
     "tags": [
       "Diagnosticare auto",
-      "Hidraulica"
-    ],
-    "matchPercentage": 65,
-    "reason": "Întreținerea autocamioanelor și utilajelor folosește diagnosticarea și service-ul auto, dar rolul este tehnic de execuție."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166487",
-    "title": "INGINER MECANIC",
-    "company": "AEROSTAR SA",
-    "location": [
-      "BACAU",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:29:15.555Z",
-    "status": "scraped",
-    "tags": [
-      "organe de masini",
-      "CAD/CAE"
-    ],
-    "matchPercentage": 65,
-    "reason": "Inginer mecanic cu experiență sub 3 ani, folosește competențe de organe de mașini și proiectare CAD, domeniu mecanic parțial apropiat."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161437030-working-student-deep-learning-data-science",
-    "title": "Working student Deep Learning &amp; Data Science",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
-    "status": "scraped",
-    "tags": [
-      "Programare",
-      "Metode numerice"
-    ],
-    "matchPercentage": 65,
-    "reason": "Dezvoltarea de soluții AI pentru ADAS auto se potrivește parțial prin programare și modelare numerică, dar accentul este pe data science."
-  },
-  {
-    "url": "https://www.randstad.ro/locuri-de-munca/mecanic-trotinete-electrice_bucuresti_5527/",
-    "title": "mecanic trotinete electrice",
-    "company": "RANDSTAD ROMANIA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:08:26.097Z",
-    "status": "scraped",
-    "tags": [
-      "Diagnosticare",
-      "Vehicule electrice"
+      "Service auto"
     ],
     "matchPercentage": 62,
-    "reason": "Service mecanic pentru trotinete electrice, relevant partial pentru diagnosticare si propulsie electrica la nivel de inceput."
+    "reason": "Mecanic auto cu sarcini de diagnosticare si reparatie, se potriveste partial pe zona de service auto."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162476972-working-student-production-maintenance",
-    "title": "Working Student - Production Maintenance",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3442079",
+    "title": "INGINER/SUBINGINER TEHNOLOG PRELUCRARI MECANICE",
+    "company": "NETVERS S.R.L.",
     "location": [
-      "România"
+      "Bașcov",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
+    "date": "2026-12-03T17:59:32.004Z",
     "status": "scraped",
     "tags": [
-      "Electrotehnica",
-      "Mecanica fluidelor"
+      "Prelucrare mecanica",
+      "Masini-unelte"
     ],
     "matchPercentage": 62,
-    "reason": "Working student în mentenanță tehnică, cu inspecții, verificări de siguranță electrică și etanșeitate, parțial relevante."
+    "reason": "Tehnolog prelucrari mecanice foloseste direct competentele de prelucrare si masini-unelte, desi experienta 3-5 ani depaseste usor junior."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3307352",
+    "title": "MECANIC AUTO",
+    "company": "EXTREME4ALL SRL",
+    "location": [
+      "Arad",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.036Z",
+    "status": "scraped",
+    "tags": [
+      "Diagnosticare auto",
+      "Service auto"
+    ],
+    "matchPercentage": 60,
+    "reason": "Mecanic auto entry-level cu sarcini de diagnosticare si reparatie, potrivire partiala pe service auto."
   }
 ]
