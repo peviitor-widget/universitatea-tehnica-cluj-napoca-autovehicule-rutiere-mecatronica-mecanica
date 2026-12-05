@@ -1,74 +1,20 @@
 [
   {
-    "url": "https://teamtailor.salesconsulting.ro/jobs/8761361-test-lab-technician-engineer",
-    "title": "Test Lab Technician / Engineer",
-    "company": "SALES CONSULTING SRL",
-    "location": [
-      "Sibiu",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.991Z",
-    "status": "scraped",
-    "tags": [
-      "Testare auto",
-      "Sisteme hidraulice"
-    ],
-    "matchPercentage": 82,
-    "reason": "Testare functionala si de durabilitate pe standuri servohidraulice pentru amortizoare, potrivire directa pe testare auto."
-  },
-  {
-    "url": "https://teamtailor.salesconsulting.ro/jobs/8760007-test-engineer",
-    "title": "Test Engineer",
-    "company": "SALES CONSULTING SRL",
-    "location": [
-      "Sibiu",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.991Z",
-    "status": "scraped",
-    "tags": [
-      "Testare auto",
-      "Omologare"
-    ],
-    "matchPercentage": 82,
-    "reason": "Testarea de produse si prototipuri auto, cu analiza defectiunilor si echipamente de masurare, se potriveste direct domeniului si nivelului tau."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3455809",
-    "title": "PROIECTANT INGINER MECANIC",
-    "company": "EUROART SRL",
-    "location": [
-      "Craiova",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.953Z",
-    "status": "scraped",
-    "tags": [
-      "Organe de masini",
-      "CAD/CAE"
-    ],
-    "matchPercentage": 78,
-    "reason": "Inginer proiectant mecanic cu sub 3 ani experienta, potrivit pentru proiectare mecanica si CAD."
-  },
-  {
-    "url": "https://pompeulei.ro/cariere/mecanic-auto",
-    "title": "Mecanic auto",
-    "company": "POMPEULEI S.R.L.",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
+    "title": "Electronics Hardware Design Engineer",
+    "company": "ROBERT BOSCH SRL",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:32.046Z",
+    "date": "2026-12-04T14:35:34.203Z",
     "status": "scraped",
     "tags": [
-      "Diagnosticare auto",
-      "Service auto"
+      "electronica aplicata",
+      "sisteme auto"
     ],
-    "matchPercentage": 62,
-    "reason": "Mecanic auto cu sarcini de diagnosticare si reparatie, se potriveste partial pe zona de service auto."
+    "matchPercentage": 82,
+    "reason": "Proiectare electronica hardware pentru powertrain auto, foloseste direct competentele de electronica aplicata si sisteme auto la nivel entry/junior."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3442079",
@@ -85,25 +31,114 @@
       "Prelucrare mecanica",
       "Masini-unelte"
     ],
-    "matchPercentage": 62,
-    "reason": "Tehnolog prelucrari mecanice foloseste direct competentele de prelucrare si masini-unelte, desi experienta 3-5 ani depaseste usor junior."
+    "matchPercentage": 70,
+    "reason": "Tehnolog prelucrari mecanice foloseste direct prelucrarea mecanica si masini-unelte, nivel inginer/subinginer acceptabil."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3307352",
-    "title": "MECANIC AUTO",
-    "company": "EXTREME4ALL SRL",
+    "url": "https://apply.workable.com/j/93AABAA821",
+    "title": "Embedded C Software Engineer | Aviation",
+    "company": "GARMIN SERV SRL",
     "location": [
-      "Arad",
+      "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:32.036Z",
+    "date": "2026-12-04T18:52:06.407Z",
     "status": "scraped",
     "tags": [
-      "Diagnosticare auto",
-      "Service auto"
+      "programare",
+      "microprocesoare"
+    ],
+    "matchPercentage": 66,
+    "reason": "Dezvoltare software embedded in C pentru sisteme cu microprocesoare, competenta tehnica relevanta pentru mecatronica, desi domeniul aviației diferă de auto."
+  },
+  {
+    "url": "https://www.randstad.ro/locuri-de-munca/mecanic-auto-bucuresti_bucuresti_5520/",
+    "title": "mecanic auto bucuresti",
+    "company": "RANDSTAD ROMANIA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:18:08.766Z",
+    "status": "scraped",
+    "tags": [
+      "diagnosticare auto",
+      "service auto"
+    ],
+    "matchPercentage": 65,
+    "reason": "Mecanic auto în service, folosește direct competențe de diagnosticare și service auto."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3442073",
+    "title": "TEHNICIAN PRELUCRARI MECANICE",
+    "company": "NETVERS S.R.L.",
+    "location": [
+      "Bașcov",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.004Z",
+    "status": "scraped",
+    "tags": [
+      "prelucrare mecanica",
+      "masini-unelte"
+    ],
+    "matchPercentage": 65,
+    "reason": "Tehnician prelucrari mecanice se potriveste direct domeniului, dar cere 3-5 ani experienta, peste nivelul de junior."
+  },
+  {
+    "url": "https://teamtailor.salesconsulting.ro/jobs/8825662-inginer-ofertare-debitare-laser",
+    "title": "Inginer ofertare (debitare laser)",
+    "company": "SALES CONSULTING SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-05T01:59:48.784Z",
+    "status": "scraped",
+    "tags": [
+      "Desen tehnic",
+      "Prelucrare mecanica"
+    ],
+    "matchPercentage": 63,
+    "reason": "Rol tehnic de ofertare pentru debitare laser, bazat pe interpretarea desenelor tehnice si cunoasterea prelucrarii metalelor, la nivel de absolvent."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3441049",
+    "title": "LABORANT DETERMINARI FIZICO-MECANICE",
+    "company": "MICHELIN ROMANIA S.A.",
+    "location": [
+      "Florești",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T18:52:06.156Z",
+    "status": "scraped",
+    "tags": [
+      "Tehnologia materialelor",
+      "Rezistenta materialelor"
+    ],
+    "matchPercentage": 62,
+    "reason": "Determinari fizico-mecanice in laborator Michelin, relevanta partiala pentru materiale si rezistenta, nivel entry."
+  },
+  {
+    "url": "https://www.9to5.ro/loc-de-munca/maistru-intretinere-si-reparatii-masini-unelte-botosani/",
+    "title": "Maistru Întretinere Si Reparatii Masini-Unelte",
+    "company": "PUIUL AURIU S.R.L.",
+    "location": [
+      "Botoșani",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T15:25:34Z",
+    "status": "scraped",
+    "tags": [
+      "masini-unelte",
+      "mentenanta"
     ],
     "matchPercentage": 60,
-    "reason": "Mecanic auto entry-level cu sarcini de diagnosticare si reparatie, potrivire partiala pe service auto."
+    "reason": "Mentenanta si repararea masinilor-unelte e partial relevanta, desi firma activeaza in productia carnii."
   }
 ]
