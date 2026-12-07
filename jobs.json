@@ -1,37 +1,20 @@
 [
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156335389-working-student-in-manufacturing-engineering-support",
-    "title": "Working Student in Manufacturing Engineering Support",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132632779-working-student-manufacturing-engineering-support",
+    "title": "Working Student – Manufacturing Engineering Support",
     "company": "ROBERT BOSCH SRL",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-12-05T15:26:02.788Z",
+    "date": "2026-12-06T15:28:18.525Z",
     "status": "scraped",
     "tags": [
-      "Prelucrare mecanica",
+      "Pneumatica",
       "Fabricatie"
     ],
-    "matchPercentage": 78,
-    "reason": "Internship în inginerie de fabricație, cu expunere la echipamente și procese de producție relevante pentru profilul mecanic/auto."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
-    "title": "Electronics Hardware Design Engineer",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-05T15:26:02.787Z",
-    "status": "scraped",
-    "tags": [
-      "electronică aplicată",
-      "propulsie auto"
-    ],
-    "matchPercentage": 75,
-    "reason": "Proiectare hardware electronic pentru powertrain auto folosește direct competențele de electronică aplicată și propulsie, la un nivel nesenior."
+    "matchPercentage": 88,
+    "reason": "Poziție de student în inginerie de fabricație, cu lucru direct pe sisteme mecanice și pneumatice în linia de producție, foarte relevantă pentru profilul tău."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3166487",
@@ -42,31 +25,81 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-05T15:17:59.107Z",
+    "date": "2026-12-06T15:21:49.122Z",
     "status": "scraped",
     "tags": [
-      "rezistența materialelor",
-      "CAD/CAE"
+      "organe mașini",
+      "rezistența materialelor"
     ],
-    "matchPercentage": 65,
-    "reason": "Inginer mecanic entry-level folosind analiză structurală, materiale și CAD, parțial relevant pentru profilul auto/mecanic."
+    "matchPercentage": 85,
+    "reason": "Inginer mecanic entry-level în producție aerospațială, potrivit pentru proiectare/organe, materiale și prelucrare mecanică."
   },
   {
-    "url": "https://www.randstad.ro/locuri-de-munca/mecanic-auto-bucuresti_bucuresti_5520/",
-    "title": "mecanic auto bucuresti",
-    "company": "RANDSTAD ROMANIA SRL",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
+    "title": "Electronics Hardware Design Engineer",
+    "company": "ROBERT BOSCH SRL",
     "location": [
-      "București",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-12-05T15:11:39.255Z",
+    "date": "2026-12-06T15:28:18.524Z",
     "status": "scraped",
     "tags": [
-      "Diagnostica auto",
-      "Tehnici diagnosticare"
+      "electronica aplicata",
+      "sisteme auto"
+    ],
+    "matchPercentage": 80,
+    "reason": "Proiectare hardware electronic pentru powertrain auto foloseste direct competentele de electronica aplicata si sisteme auto, la nivel de inginer."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143555199-working-student-mechanical-field",
+    "title": "Working Student Mechanical Field",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:28:18.525Z",
+    "status": "scraped",
+    "tags": [
+      "Mecanica",
+      "Mentenanta"
+    ],
+    "matchPercentage": 75,
+    "reason": "Rol de student în domeniu mecanic, cu suport pentru standarde de producție/mentenanță și proiecte de îmbunătățire, potrivit competențelor tehnice."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147955469-working-student-industrial-engineering",
+    "title": "Working Student Industrial Engineering",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:28:18.525Z",
+    "status": "scraped",
+    "tags": [
+      "Fabricatie",
+      "Ergonomie"
+    ],
+    "matchPercentage": 65,
+    "reason": "Poziție de student în inginerie industrială, cu activități de analiză procese, ergonomie și organizare a posturilor, parțial relevante pentru fabricație și producție."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155250460-mecanic",
+    "title": "Mecanic",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-06T15:28:18.524Z",
+    "status": "scraped",
+    "tags": [
+      "prelucrare mecanica",
+      "control dimensional"
     ],
     "matchPercentage": 62,
-    "reason": "Mecanic auto se încadrează în domeniul diagnosticării și service-ului auto, folosind tehnicile de diagnosticare, deși e un rol practic de atelier."
+    "reason": "Sarcini de intretinere si reparatie mecanica a utilajelor, cu utilizarea instrumentelor de masura si control dimensional, se potrivesc partial cu competentele de fabricatie/prelucrare mecanica."
   }
 ]
