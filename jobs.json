@@ -1,40 +1,5 @@
 [
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000132632779-working-student-manufacturing-engineering-support",
-    "title": "Working Student – Manufacturing Engineering Support",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:28:18.525Z",
-    "status": "scraped",
-    "tags": [
-      "Pneumatica",
-      "Fabricatie"
-    ],
-    "matchPercentage": 88,
-    "reason": "Poziție de student în inginerie de fabricație, cu lucru direct pe sisteme mecanice și pneumatice în linia de producție, foarte relevantă pentru profilul tău."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166487",
-    "title": "INGINER MECANIC",
-    "company": "AEROSTAR SA",
-    "location": [
-      "BACAU",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:21:49.122Z",
-    "status": "scraped",
-    "tags": [
-      "organe mașini",
-      "rezistența materialelor"
-    ],
-    "matchPercentage": 85,
-    "reason": "Inginer mecanic entry-level în producție aerospațială, potrivit pentru proiectare/organe, materiale și prelucrare mecanică."
-  },
-  {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
     "title": "Electronics Hardware Design Engineer",
     "company": "ROBERT BOSCH SRL",
@@ -42,64 +7,49 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
+    "date": "2026-12-07T18:55:16.753Z",
     "status": "scraped",
     "tags": [
       "electronica aplicata",
-      "sisteme auto"
+      "propulsie hibrida"
     ],
-    "matchPercentage": 80,
-    "reason": "Proiectare hardware electronic pentru powertrain auto foloseste direct competentele de electronica aplicata si sisteme auto, la nivel de inginer."
+    "matchPercentage": 88,
+    "reason": "Proiectare hardware electronic pentru powertrain auto, direct pe electronica aplicată și propulsii, nivel adecvat."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143555199-working-student-mechanical-field",
-    "title": "Working Student Mechanical Field",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3447127",
+    "title": "MECANIC AUTO",
+    "company": "VERTATEL INTERNATIONAL S.R.L.",
     "location": [
-      "România"
+      "MAGURELE",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.525Z",
+    "date": "2026-12-07T18:49:45Z",
     "status": "scraped",
     "tags": [
-      "Mecanica",
-      "Mentenanta"
+      "diagnostica auto",
+      "service auto"
     ],
-    "matchPercentage": 75,
-    "reason": "Rol de student în domeniu mecanic, cu suport pentru standarde de producție/mentenanță și proiecte de îmbunătățire, potrivit competențelor tehnice."
+    "matchPercentage": 66,
+    "reason": "Mecanic auto în service, domeniu direct de diagnostică și service auto, nivel entry-level potrivit."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147955469-working-student-industrial-engineering",
-    "title": "Working Student Industrial Engineering",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://www.jobrapid.ro/locuri-de-munca/mecanic-auto-in-magurele-1733003.html",
+    "title": "Mecanic Auto",
+    "company": "VERTATEL INTERNATIONAL S.R.L.",
     "location": [
-      "România"
+      "Măgurele",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:28:18.525Z",
+    "date": "2026-11-13T12:57:30Z",
     "status": "scraped",
     "tags": [
-      "Fabricatie",
-      "Ergonomie"
-    ],
-    "matchPercentage": 65,
-    "reason": "Poziție de student în inginerie industrială, cu activități de analiză procese, ergonomie și organizare a posturilor, parțial relevante pentru fabricație și producție."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155250460-mecanic",
-    "title": "Mecanic",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:28:18.524Z",
-    "status": "scraped",
-    "tags": [
-      "prelucrare mecanica",
-      "control dimensional"
+      "Diagnosticare auto",
+      "Service auto"
     ],
     "matchPercentage": 62,
-    "reason": "Sarcini de intretinere si reparatie mecanica a utilajelor, cu utilizarea instrumentelor de masura si control dimensional, se potrivesc partial cu competentele de fabricatie/prelucrare mecanica."
+    "reason": "Pozitie entry-level de mecanic auto fara experienta, relevanta partial pentru service si diagnosticare auto, dar este rol tehnic executant."
   }
 ]
