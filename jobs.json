@@ -1,5 +1,22 @@
 [
   {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
+    "title": "Electronics Hardware Design Engineer",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-09T20:23:17.471Z",
+    "status": "scraped",
+    "tags": [
+      "electronica aplicata",
+      "autovehicule electrice"
+    ],
+    "matchPercentage": 82,
+    "reason": "Proiectare hardware electronic pentru powertrain auto, foloseste direct electronica aplicata si propulsia, nivel de inginer fara senioritate."
+  },
+  {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3166487",
     "title": "INGINER MECANIC",
     "company": "AEROSTAR SA",
@@ -8,67 +25,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:48:15.094Z",
+    "date": "2026-12-09T20:07:27.601Z",
     "status": "scraped",
     "tags": [
-      "proiectare 3D",
-      "prelucrare mecanica"
-    ],
-    "matchPercentage": 82,
-    "reason": "Mechanical engineer with under 3 years experience using mechanical design and fabrication competencies."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
-    "title": "Electronics Hardware Design Engineer",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-08T17:57:59.115Z",
-    "status": "scraped",
-    "tags": [
-      "Electronica aplicata",
-      "Propulsie auto"
-    ],
-    "matchPercentage": 80,
-    "reason": "Proiectare hardware electronic pentru powertrain auto, folosește electronică aplicată și microprocesoare."
-  },
-  {
-    "url": "https://www.jobrapid.ro/locuri-de-munca/mecanic-auto-in-magurele-1733003.html",
-    "title": "Mecanic Auto",
-    "company": "VERTATEL INTERNATIONAL S.R.L.",
-    "location": [
-      "Măgurele",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-13T12:57:30Z",
-    "status": "scraped",
-    "tags": [
-      "Service auto",
-      "Diagnosticare"
+      "Analiza structurala",
+      "CAD/CAE"
     ],
     "matchPercentage": 78,
-    "reason": "Mecanic auto entry-level (fara experienta) in domeniu auto, potrivit partial pentru profil service/diagnostica, desi e rol practic de atelier."
-  },
-  {
-    "url": "https://www.randstad.ro/locuri-de-munca/mecanic-auto-bucuresti_bucuresti_5520/",
-    "title": "mecanic auto bucuresti",
-    "company": "RANDSTAD ROMANIA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-08T17:37:56.043Z",
-    "status": "scraped",
-    "tags": [
-      "Service auto",
-      "Diagnosticare"
-    ],
-    "matchPercentage": 72,
-    "reason": "Mecanic auto in service este relevant pentru diagnostica/service auto, dar anuntul este sumar si pare orientat pe experienta practica, nu internship/junior clar."
+    "reason": "Rol de inginer mecanic entry-level in industrie aeronautica, cu aplicare directa a competentelor de proiectare mecanica si analiza structurala."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3447127",
@@ -79,13 +43,48 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:53:59Z",
+    "date": "2026-12-09T20:17:03Z",
     "status": "scraped",
     "tags": [
-      "Diagnostica auto",
+      "Diagnosticare auto",
       "Service auto"
     ],
+    "matchPercentage": 68,
+    "reason": "Post entry-level de mecanic auto, relevant pentru diagnosticare și service, deși este sub nivelul de inginer."
+  },
+  {
+    "url": "https://www.randstad.ro/locuri-de-munca/mecanic-auto-bucuresti_bucuresti_5520/",
+    "title": "mecanic auto bucuresti",
+    "company": "RANDSTAD ROMANIA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-09T19:56:34.203Z",
+    "status": "scraped",
+    "tags": [
+      "diagnosticare auto",
+      "service auto"
+    ],
     "matchPercentage": 60,
-    "reason": "Mecanic auto entry-level în domeniul service/diagnosticării auto, potrivire parțială cu competențele de diagnosticare."
+    "reason": "Mecanic auto în service, domeniu de diagnoză/service auto, dar rol de meseriaș cu experiență, potrivire parțială."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162476972-working-student-production-maintenance",
+    "title": "Working Student - Production Maintenance",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-09T20:23:17.471Z",
+    "status": "scraped",
+    "tags": [
+      "Electrotehnica",
+      "Masini-unelte"
+    ],
+    "matchPercentage": 60,
+    "reason": "Poziție de working student în mentenanță producție cu activități tehnice (inspecții echipamente, siguranță electrică) parțial aliniate profilului."
   }
 ]
