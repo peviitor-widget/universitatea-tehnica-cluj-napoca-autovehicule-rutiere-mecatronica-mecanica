@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://www.jobrapid.ro/locuri-de-munca/mecanic-auto-in-magurele-1733003.html",
+    "title": "Mecanic Auto",
+    "company": "VERTATEL INTERNATIONAL S.R.L.",
+    "location": [
+      "Măgurele",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-13T12:57:30Z",
+    "status": "scraped",
+    "tags": [
+      "Diagnosticare auto",
+      "Service auto"
+    ],
+    "matchPercentage": 82,
+    "reason": "Mecanic auto entry-level, fără experiență, în service auto, folosește diagnosticarea și competențele mecanice."
+  },
+  {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
     "title": "Electronics Hardware Design Engineer",
     "company": "ROBERT BOSCH SRL",
@@ -7,50 +25,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-12-09T20:23:17.471Z",
+    "date": "2026-12-10T22:15:46.695Z",
     "status": "scraped",
     "tags": [
       "electronica aplicata",
-      "autovehicule electrice"
+      "sisteme de control auto"
     ],
-    "matchPercentage": 82,
-    "reason": "Proiectare hardware electronic pentru powertrain auto, foloseste direct electronica aplicata si propulsia, nivel de inginer fara senioritate."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166487",
-    "title": "INGINER MECANIC",
-    "company": "AEROSTAR SA",
-    "location": [
-      "BACAU",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:07:27.601Z",
-    "status": "scraped",
-    "tags": [
-      "Analiza structurala",
-      "CAD/CAE"
-    ],
-    "matchPercentage": 78,
-    "reason": "Rol de inginer mecanic entry-level in industrie aeronautica, cu aplicare directa a competentelor de proiectare mecanica si analiza structurala."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3447127",
-    "title": "MECANIC AUTO",
-    "company": "VERTATEL INTERNATIONAL S.R.L.",
-    "location": [
-      "MAGURELE",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:17:03Z",
-    "status": "scraped",
-    "tags": [
-      "Diagnosticare auto",
-      "Service auto"
-    ],
-    "matchPercentage": 68,
-    "reason": "Post entry-level de mecanic auto, relevant pentru diagnosticare și service, deși este sub nivelul de inginer."
+    "matchPercentage": 80,
+    "reason": "Proiectare hardware electronic pentru powertrain auto, potrivit cu electronica aplicata si sistemele de control auto."
   },
   {
     "url": "https://www.randstad.ro/locuri-de-munca/mecanic-auto-bucuresti_bucuresti_5520/",
@@ -61,30 +43,49 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T19:56:34.203Z",
+    "date": "2026-12-10T21:56:58.015Z",
+    "status": "scraped",
+    "tags": [
+      "Diagnosticare auto",
+      "Service auto"
+    ],
+    "matchPercentage": 70,
+    "reason": "Mecanic auto în service, domeniu direct de diagnosticare și service, dar experiența cerută îl face doar parțial potrivit."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3166487",
+    "title": "INGINER MECANIC",
+    "company": "AEROSTAR SA",
+    "location": [
+      "BACAU",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:04:59.739Z",
+    "status": "scraped",
+    "tags": [
+      "organe de masini",
+      "CAD"
+    ],
+    "matchPercentage": 68,
+    "reason": "Inginer mecanic la nivel junior care foloseste rezistenta materialelor, organe de masini si proiectare CAD, domeniu mecanic adiacent auto."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3447127",
+    "title": "MECANIC AUTO",
+    "company": "VERTATEL INTERNATIONAL S.R.L.",
+    "location": [
+      "MAGURELE",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:11:41Z",
     "status": "scraped",
     "tags": [
       "diagnosticare auto",
       "service auto"
     ],
-    "matchPercentage": 60,
-    "reason": "Mecanic auto în service, domeniu de diagnoză/service auto, dar rol de meseriaș cu experiență, potrivire parțială."
-  },
-  {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162476972-working-student-production-maintenance",
-    "title": "Working Student - Production Maintenance",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-09T20:23:17.471Z",
-    "status": "scraped",
-    "tags": [
-      "Electrotehnica",
-      "Masini-unelte"
-    ],
-    "matchPercentage": 60,
-    "reason": "Poziție de working student în mentenanță producție cu activități tehnice (inspecții echipamente, siguranță electrică) parțial aliniate profilului."
+    "matchPercentage": 65,
+    "reason": "Mecanic auto entry-level care foloseste direct cunostintele de diagnosticare si service auto."
   }
 ]
